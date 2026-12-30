@@ -1,0 +1,17 @@
+{
+ "name": "AERUL — calitatea aerului lângă tine",
+ "short_name": "AERUL",
+ "lang": "ro",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1565c0",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
